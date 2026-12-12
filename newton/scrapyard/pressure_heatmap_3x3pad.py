@@ -7,7 +7,8 @@ import matplotlib.colors as mcolors
 
 z_pad_surface = 0.010
 
-data = pd.read_csv("../logs/EXP5_i01_sim-outputs_03-07-2026_14:10:02.csv")
+data = pd.read_csv("../logs/EXP5_i03_sim-outputs_07-07-2026_15:11:51.csv")
+data = data.iloc[100:]
 SUBTRACT_MEDIAN = True
 
 mask_poking = data["robot_ee_z_m"] <= z_pad_surface + 0.0005
@@ -18,7 +19,7 @@ y = data["robot_ee_y_m"].iloc[mask_poking]
 x_range = [np.min(x), np.max(x)]
 y_range = [np.min(y), np.max(y)]
 
-n_bins = 200
+n_bins = 100
 x_interp = np.linspace(x_range[0], x_range[1], n_bins)
 y_interp = np.linspace(y_range[0], y_range[1], n_bins)
 binsize_x = x_interp[1] - x_interp[0]

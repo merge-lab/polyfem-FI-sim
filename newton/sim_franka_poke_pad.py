@@ -591,10 +591,6 @@ class ThighpadPokeTest:
         mesh_ch2 = trimesh.Trimesh(vertices=state_now.particle_q[self.pad_start_particle_idx:].numpy(), faces=idxs_ch2)
         print(f"Channel 2 volume trimesh: {mesh_ch2.volume}")
         print(f"Our calculation: {volumes[1]}")
-        # ch2_vert_idxs = np.unique(idxs_ch2)
-        # ch2_verts_np = state_now.particle_q.numpy()[ch2_vert_idxs, :]
-        # ch2_vol_cvx = ConvexHull(ch2_verts_np).volume
-        # print(f"Channel 2 convex hull volume: {ch2_vol_cvx}")
 
 
         # Compute channel pressure using ideal gas laws
