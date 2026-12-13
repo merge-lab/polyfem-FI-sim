@@ -340,7 +340,7 @@ class ThighpadPokeTest:
             k_lambda    = self.sim_params.material_k_lambda,
             k_damp      = self.sim_params.material_k_damp,
         )
-        id_channel = 2
+        id_channel = 1
         self.ids_channel = dict_surf_select[id_channel]
 
         ## ======= Add Franka arm =============
